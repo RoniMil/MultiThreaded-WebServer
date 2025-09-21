@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .image {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 100px;
+        }
+
+        body {
+            background-color: #d37b16;
+            /* Replace with your desired color code or name */
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- moving title -->
+    <marquee direction="left" scrollamount="15">
+        <h1 style="color:rgb(47, 47, 241); font-size: larger;">Computer networks 2023: Lab</h1>
+    </marquee>
+    <marquee direction="right" scrollamount="50">
+        <h1 style="color:rgb(47, 47, 241);">Computer networks 2023: Lab</h1>
+    </marquee>
+
+    <!-- full name -->
+    <h1 style="color:red; font-family: Arial, Helvetica, sans-serif;">Roni Milstein and Gal Markfeld</h2>
+
+        <!-- images -->
+        <div class="image">
+            <img src="download1.jpg" height="269px" width="478px">
+            <img src="download2.jpg" height="270px" width="480px">
+        </div><br>
+
+        <!-- links -->
+        <a href="https://moodle.runi.ac.il/2024/course/view.php?id=2401572">Course website</a><br>
+        <a href="https://en.wikipedia.org/wiki/Rubber_duck_debugging">Favorite website</a>
+
+        <!-- horizontal line -->
+        <hr>
+
+        <!-- form -->
+        <form action="http://localhost:8080/params_info.html" method="post">
+            
+            <label for="sender">Sender</label><br>
+            <input type="text" id="sender" name="sender"><br>
+
+            <label for="receiver">Receiver</label><br>
+            <input type="text" id="receiver" name="receiver"><br>
+
+            <label for="subject">Subject</label><br>
+            <input type="text" id="subject" name="subject"><br>
+
+            <label for="message">Message Field</label><br>
+            <input type="text" id="message" name="message"><br>
+
+            <label for="message">Check Box</label><br>
+            <input type="checkbox" id="checkbox" name="checkbox"><br><br>
+
+            <input type="submit"><br><br>
+
+            <label for="message">Text Area</label><br>
+            <textarea>This is Text Area</textarea><br>
+
+        </form>
+
+</body>
+
+</html>
+
+
